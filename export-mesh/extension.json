@@ -1,8 +1,9 @@
 {
-    "name": "Mesh & Texture Exporter",
-    "description": "Exports current drawcall's VS-in mesh (OBJ) and bound textures.",
-    "version": "1.0",
-    "extension_api_version": "1.0",
-    "minimum_renderdoc_version": "1.4",
-    "authors": ["RenderDoc Plugin"]
+	"extension_api": 1,
+	"name": "Mesh & Texture Exporter",
+	"version": "1.0",
+	"minimum_renderdoc": "1.4",
+	"description": "Exports current drawcall's VS-in mesh (OBJ) and bound textures.",
+	"author": "Scriptkit <scriptkitz@hotmail.com>",
+	"url": "https://github.com/scriptkitz/my-renderdoc-scripts"
 }
